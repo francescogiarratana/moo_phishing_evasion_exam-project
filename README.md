@@ -25,7 +25,7 @@ We benchmark **NSGA-II** against **NSGA-III** under an equal budget of 2,000 eva
    source .venv/bin/activate
    pip install -r requirements.txt
    ```
-2. **Dataset:** Download `phishing_email.csv` (~102 MB) from the [Kaggle Phishing Email Dataset](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset/data?select=phishing_email.csv) and place it in `Data/phishing_email.csv` before running the notebook from scratch (excluded from Git due to GitHub's 100 MB limit; all outputs and plots are already saved in the notebook).
+2. **Dataset:** Download `phishing_email.csv` (~106 MB) from the [Kaggle Phishing Email Dataset](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset/data?select=phishing_email.csv) and place it in `Data/phishing_email.csv` before running the notebook from scratch (excluded from Git due to GitHub's 100 MB limit; all outputs and plots are already saved in the notebook).
 3. Launch Jupyter and open `moo_phishing_evasion.ipynb`:
    ```bash
    jupyter notebook moo_phishing_evasion.ipynb
