@@ -1,0 +1,9 @@
+platypus-opt
+scikit-learn
+pandas
+numpy
+matplotlib
+nltk
+dnstwist
+confusable-homoglyphs
+jupyter
